@@ -1,16 +1,21 @@
 ## Hi there 👋
+# 个人介绍
+大家好我是lllgyc，一名来自福州大学计算机与大数据的大三学生。平时喜欢打乒乓球，逛街，打游戏。
 
-<!--
-**lllgyc/lllgyc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 自我技能评估
+掌握了一定的编程能力，但仍有很大的成长空间，需要多多努力。
 
-Here are some ideas to get you started:
+# 感兴趣的方面
+对游戏开发和数据分析都有兴趣，正在学习数据挖掘相关的内容。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 未来三年的发展方向
+优先就业，在有条件的情况下会继续升学。
+
+# 项目经验
+- 胃腺癌多组学整合分子分型项目（TCGA数据挖掘）
+
+# 技能
+- c/c++、python、matlab基础
+- R语言数据处理与可视化、无监督聚类、生存分析
+- Git/GitHub版本控制
+- nodejs
